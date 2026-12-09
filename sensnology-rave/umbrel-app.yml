@@ -26,7 +26,7 @@ environment:
 icon: https://cdn.jsdelivr.net/gh/henrikekblad/rave@main/frontend/public/icon.svg
 category: social
 name: Rave
-version: "0.10.4"
+version: "0.10.5"
 tagline: All your mail in one self-hosted mailbox
 description: >-
   Rave is a fast webmail that collects the mail of your Gmail, Outlook.com, work and other
